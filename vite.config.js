@@ -8,9 +8,6 @@ export default defineConfig({
     host: '0.0.0.0',
     allowedHosts: true,
   },
-  build: {
-    outDir: 'build',
-  },
   plugins: [react()],
   test: {
     environment: 'jsdom',
